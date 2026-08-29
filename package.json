@@ -1,0 +1,15 @@
+{
+  "name": "chaurasiyashivam",
+  "version": "1.0.2",
+  "description": "",
+  "license": "MIT",
+  "author": "shivam chaurasiya",
+  "type": "commonjs",
+  "main": "index.js",
+  "bin": {
+    "chaurasiyashivam": "index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
